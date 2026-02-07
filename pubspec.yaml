@@ -1,0 +1,43 @@
+name: hydroponics_app
+description: A smart hydroponics farm management app
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP requests for Blynk API
+  http: ^1.1.0
+  
+  # Firebase Authentication (uncomment when ready to use)
+  # firebase_core: ^2.24.2
+  # firebase_auth: ^4.15.3
+  # cloud_firestore: ^4.13.6
+  
+  # UI Components
+  cupertino_icons: ^1.0.6
+  
+  # Charts for analytics (optional - for future features)
+  # fl_chart: ^0.66.0
+  
+  # Shared Preferences for local storage
+  # shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Add app icons and images here
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
